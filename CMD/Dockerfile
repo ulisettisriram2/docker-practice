@@ -1,3 +1,3 @@
 FROM ubuntu:latest
 RUN apt-get update && apt-get install -y nginx
-CMD ["echo", "Hello, World!"]
+CMD ["sleep", "300"]
